@@ -219,8 +219,9 @@ ALSO = [("Maintenance and warehouse", "Locomotive repairs, parts and QR labels, 
         ("PDF signing tools", "Two earlier apps for work, 2023 to 2024", None),
         ("Report mailer", "Scheduled Excel reports sent by email, for work", None),
         ("higgsfield-video-engineer", "Open pull request: render on the GPU on Linux", GH + "higgsfield-ai/higgsfield-video-engineer/pull/16"),
-        ("indoor-exploration-tb4", "TurtleBot 4 in simulation, first milestone of six", GH + "nzekenov/indoor-exploration-tb4"),
-        ("distributed_poker", "Multiplayer poker over a network, course project", GH + "nzekenov/distributed_poker")]
+        ("distributed_poker", "Texas hold’em for friends on one network", GH + "nzekenov/distributed_poker"),
+        ("railways", "3,500 locomotive parts as a searchable tree", GH + "nzekenov/railways"),
+        ("indoor-exploration-tb4", "TurtleBot 4 in simulation, first milestone of six", GH + "nzekenov/indoor-exploration-tb4")]
 
 
 def row(a, title, note, link):
