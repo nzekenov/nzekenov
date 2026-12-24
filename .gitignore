@@ -1,0 +1,5 @@
+preview-*.png
+options/
+contacts.local.json
+__pycache__/
+activity.local.json
